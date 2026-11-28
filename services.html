@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services | AlertLens</title>
+<meta name="description" content="AlertLens services: alert explanation, log summaries, ATT&CK mapping with evidence and guided next steps.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html" class=active aria-current=page>Services</a><a href="features.html">Product Features</a><a href="demo.html">Demo</a><a href="contact.html">Contact Us</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap block narrow">
+  <h1>Services</h1>
+  <p class="lead">What AlertLens does for an analyst on every case.</p>
+</section>
+<section class="wrap block">
+  <div class="grid2">
+    <div class="card"><h3>1. Alert explanation</h3><p>Turns the alert title, description and detection logic into a clear explanation: what it means, why it fired and why it may matter.</p></div>
+    <div class="card"><h3>2. Log summarisation</h3><p>Reads Windows event logs, including Sysmon, and summarises the key events. Repeated identical records are merged and routine background activity is reduced.</p></div>
+    <div class="card"><h3>3. MITRE ATT&amp;CK mapping with evidence</h3><p>Suggests ATT&amp;CK techniques using retrieval from a local copy of ATT&amp;CK (Enterprise v19.2). Each suggestion lists the record IDs that support it and says whether the evidence is direct or inferred.</p></div>
+    <div class="card"><h3>4. Guided next steps</h3><p>Recommends investigation and response steps as text for a human analyst. Nothing is executed.</p></div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>Roadmap (planned, not yet available)</h2>
+    <ul class="ticks">
+      <li>Live connection to a SIEM so alerts arrive automatically.</li>
+      <li>Larger local models and improved retrieval for better technique matching.</li>
+      <li>Evaluation with working analysts.</li>
+      <li>Drafted response playbooks that always need analyst approval.</li>
+    </ul>
+    <p class="muted">These are directions we plan to evaluate. They are not part of the current prototype.</p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><div class="brand small"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></div>
+      <p>A local AI assistant for security analysts. Advisory only: every suggestion is for a human to verify.</p></div>
+    <div><h4>Explore</h4><p><a href="about.html">About Us</a> &middot; <a href="services.html">Services</a> &middot; <a href="features.html">Product Features</a> &middot; <a href="demo.html">Demo</a> &middot; <a href="contact.html">Contact Us</a></p></div>
+    <div><h4>Contact</h4><p><a href="mailto:info@alertlens.dev">info@alertlens.dev</a></p>
+      <p class="muted">AlertLens is a university senior project prototype.</p></div>
+  </div>
+  <div class="wrap legal">&copy; 2026 AlertLens. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

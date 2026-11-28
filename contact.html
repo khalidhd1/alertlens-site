@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | AlertLens</title>
+<meta name="description" content="Contact the AlertLens team by email, form or LinkedIn.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="features.html">Product Features</a><a href="demo.html">Demo</a><a href="contact.html" class=active aria-current=page>Contact Us</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap block narrow">
+  <h1>Contact us</h1>
+  <p class="lead">Questions, feedback or a chance to try AlertLens? Write to us.</p>
+</section>
+<section class="wrap block">
+  <div class="grid2">
+    <div>
+      <h2>Send a message</h2>
+      <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Message<textarea name="message" rows="6" required></textarea></label>
+        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+        <button class="btn" type="submit">Send message</button>
+        <p id="form-status" role="status" class="muted"></p>
+      </form>
+      <p class="muted" data-todo>[Set up the form: replace YOUR_FORM_ID with your Formspree form ID. See README_SITE.md.]</p>
+    </div>
+    <div>
+      <h2>Reach us directly</h2>
+      <p><b>Email</b><br><a href="mailto:info@alertlens.dev">info@alertlens.dev</a></p>
+      <h3>LinkedIn</h3>
+      <ul class="plain">
+        <li><a href="#" data-todo>Khalid on LinkedIn</a></li>
+        <li><a href="#" data-todo>Ameer on LinkedIn</a></li>
+        <li><a href="#" data-todo>Hammam on LinkedIn</a></li>
+        <li><a href="#" data-todo>Abdulkarim on LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><div class="brand small"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></div>
+      <p>A local AI assistant for security analysts. Advisory only: every suggestion is for a human to verify.</p></div>
+    <div><h4>Explore</h4><p><a href="about.html">About Us</a> &middot; <a href="services.html">Services</a> &middot; <a href="features.html">Product Features</a> &middot; <a href="demo.html">Demo</a> &middot; <a href="contact.html">Contact Us</a></p></div>
+    <div><h4>Contact</h4><p><a href="mailto:info@alertlens.dev">info@alertlens.dev</a></p>
+      <p class="muted">AlertLens is a university senior project prototype.</p></div>
+  </div>
+  <div class="wrap legal">&copy; 2026 AlertLens. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

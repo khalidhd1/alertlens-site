@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo | AlertLens</title>
+<meta name="description" content="Watch AlertLens analyse a security case: explanation, summary, ATT&CK mapping with evidence and next steps.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="features.html">Product Features</a><a href="demo.html" class=active aria-current=page>Demo</a><a href="contact.html">Contact Us</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap block narrow">
+  <h1>Demo</h1>
+  <p class="lead">See AlertLens analyse a security case.</p>
+</section>
+
+<section class="wrap block">
+  <h2>Video walkthrough</h2>
+  <div class="video card">
+    <video id="demo-video" controls preload="metadata" poster="assets/demo-poster.png">
+      <source src="assets/demo.mp4" type="video/mp4">
+    </video>
+    <p id="video-missing" class="muted" hidden data-todo>[Add your screen recording as assets/demo.mp4, or replace this block with a YouTube embed.]</p>
+  </div>
+  <p class="muted">The recording shows the real AlertLens interface analysing a sample case.</p>
+</section>
+
+<section class="wrap block">
+  <h2>Screenshots</h2>
+  <div class="grid3">
+    <figure class="card"><img src="assets/screenshot-1.png" alt="AlertLens interface: input and explanation" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'muted',textContent:'[Add assets/screenshot-1.png]'}))"><figcaption>Input and explanation</figcaption></figure>
+    <figure class="card"><img src="assets/screenshot-2.png" alt="AlertLens interface: ATT&CK mapping with evidence" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'muted',textContent:'[Add assets/screenshot-2.png]'}))"><figcaption>ATT&amp;CK mapping with cited evidence</figcaption></figure>
+    <figure class="card"><img src="assets/screenshot-3.png" alt="AlertLens interface: recommended next steps" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'muted',textContent:'[Add assets/screenshot-3.png]'}))"><figcaption>Recommended next steps</figcaption></figure>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>How a case flows through AlertLens</h2>
+  <ol class="steps">
+    <li><b>Paste or upload</b> an alert and its log records.</li>
+    <li><b>Clean and reduce</b>: records get IDs, repeats are merged, noise is reduced.</li>
+    <li><b>Explain and summarise</b> in plain language.</li>
+    <li><b>Retrieve and map</b>: ATT&amp;CK techniques are fetched from the local knowledge base and suggested with the supporting record IDs.</li>
+    <li><b>Validate</b>: every ID and every cited record is checked before it is shown.</li>
+    <li><b>Recommend</b> next steps for the analyst. Nothing is executed.</li>
+  </ol>
+</section>
+
+<section class="wrap block">
+  <h2>Run it yourself</h2>
+  <p>The prototype's source code and setup instructions are available on GitHub.</p>
+  <p><a class="btn" href="#" data-todo>View on GitHub</a></p>
+  <p class="muted">Setup needs Python 3.12 and Ollama installed locally.</p>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><div class="brand small"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></div>
+      <p>A local AI assistant for security analysts. Advisory only: every suggestion is for a human to verify.</p></div>
+    <div><h4>Explore</h4><p><a href="about.html">About Us</a> &middot; <a href="services.html">Services</a> &middot; <a href="features.html">Product Features</a> &middot; <a href="demo.html">Demo</a> &middot; <a href="contact.html">Contact Us</a></p></div>
+    <div><h4>Contact</h4><p><a href="mailto:info@alertlens.dev">info@alertlens.dev</a></p>
+      <p class="muted">AlertLens is a university senior project prototype.</p></div>
+  </div>
+  <div class="wrap legal">&copy; 2026 AlertLens. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

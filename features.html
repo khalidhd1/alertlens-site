@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Features | AlertLens</title>
+<meta name="description" content="AlertLens features, technical capabilities, target audience and competitive edge.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="features.html" class=active aria-current=page>Product Features</a><a href="demo.html">Demo</a><a href="contact.html">Contact Us</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="wrap block narrow">
+  <h1>Product features</h1>
+  <p class="lead">Benefits, technical capabilities, who it is for, and what sets it apart.</p>
+</section>
+
+<section class="wrap block">
+  <h2>Benefits</h2>
+  <div class="grid3">
+    <div class="card"><h3>Faster first read</h3><p>Explanation, summary and technique suggestions in one place.</p></div>
+    <div class="card"><h3>Checkable answers</h3><p>Every suggestion points to the exact records behind it.</p></div>
+    <div class="card"><h3>Your data stays yours</h3><p>Runs locally, with no outside AI service and no API keys.</p></div>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>Technical capabilities</h2>
+  <ul class="ticks">
+    <li>Local language model through Ollama, so no data leaves the machine.</li>
+    <li>Retrieval-augmented mapping over MITRE ATT&amp;CK Enterprise v19.2 (697 current techniques).</li>
+    <li>Validation of every technique ID against the knowledge base, with revoked IDs flagged and replacements suggested.</li>
+    <li>Evidence checks: every cited record ID must exist in the case.</li>
+    <li>Log content is treated as data, never as instructions, to resist prompt-injection text hidden in logs.</li>
+    <li>Reads Windows event XML, Sysmon and Splunk-style records, and plain text.</li>
+    <li>Web interface for pasting or uploading alerts and logs.</li>
+    <li>Automated test suite of 206 tests, plus an adversarial robustness suite.</li>
+  </ul>
+</section>
+
+<section class="wrap block">
+  <h2>Who it is for</h2>
+  <div class="grid3">
+    <div class="card"><h3>Small SOC teams</h3><p>Teams without time to research every alert from scratch.</p></div>
+    <div class="card"><h3>Security trainees</h3><p>New analysts who want an explained, evidence-linked reading of an alert.</p></div>
+    <div class="card"><h3>Privacy-sensitive organisations</h3><p>Teams that cannot send logs to a cloud AI service.</p></div>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>Our edge</h2>
+  <table class="cmp">
+    <thead><tr><th></th><th>Generic AI chat</th><th>AlertLens</th></tr></thead>
+    <tbody>
+      <tr><td>Where data goes</td><td>Sent to an online service</td><td>Stays on your machine</td></tr>
+      <tr><td>Technique IDs</td><td>May be invented or outdated</td><td>Checked against ATT&amp;CK v19.2</td></tr>
+      <tr><td>Evidence</td><td>Often not cited</td><td>Record IDs cited and verified</td></tr>
+      <tr><td>Actions</td><td>Varies</td><td>Advice only, never executed</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What we measured</h2>
+    <p class="lead">We tested the prototype on real Splunk attack data, with the test cases kept aside until the final run. Here is what the results show, including the limits.</p>
+    <div class="grid3">
+      <div class="card stat"><b>0%</b><span>invalid technique IDs with retrieval, against 17% without it</span></div>
+      <div class="card stat"><b>0%</b><span>wrong-tactic answers with retrieval, against 50% for the same model without it</span></div>
+      <div class="card stat"><b>32 / 33</b><span>robustness checks passed, including a prompt-injection test</span></div>
+    </div>
+    <p class="note"><b>Honest limits.</b> Finding the exact technique is still the hard part for the small local model: it matched the exact technique in only a minority of test cases. That is why AlertLens presents every suggestion with its evidence for the analyst to verify, and why better retrieval and larger models are on our roadmap. The test set was small (8 cases), so these figures show a direction, not a guarantee.</p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><div class="brand small"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></div>
+      <p>A local AI assistant for security analysts. Advisory only: every suggestion is for a human to verify.</p></div>
+    <div><h4>Explore</h4><p><a href="about.html">About Us</a> &middot; <a href="services.html">Services</a> &middot; <a href="features.html">Product Features</a> &middot; <a href="demo.html">Demo</a> &middot; <a href="contact.html">Contact Us</a></p></div>
+    <div><h4>Contact</h4><p><a href="mailto:info@alertlens.dev">info@alertlens.dev</a></p>
+      <p class="muted">AlertLens is a university senior project prototype.</p></div>
+  </div>
+  <div class="wrap legal">&copy; 2026 AlertLens. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

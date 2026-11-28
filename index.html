@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | AlertLens</title>
+<meta name="description" content="AlertLens: a local AI assistant that explains security alerts and maps them to MITRE ATT&CK with cited evidence.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main"><a href="index.html" class=active aria-current=page>Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="features.html">Product Features</a><a href="demo.html">Demo</a><a href="contact.html">Contact Us</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Prototype &middot; runs on your own machine</span>
+      <h1>Understand every security alert, faster.</h1>
+      <p class="lead">AlertLens is a local AI assistant for SOC analysts. It explains the alert, summarises the logs, maps the activity to MITRE ATT&amp;CK with the exact records as evidence, and suggests next steps. Your logs never leave your machine, and nothing is ever executed for you.</p>
+      <p class="cta"><a class="btn" href="demo.html">See the demo</a> <a class="btn ghost" href="features.html">Product features</a></p>
+    </div>
+    <div class="card mock" aria-label="Example of the AlertLens output layout">
+      <div class="mock-top"><i></i><i></i><i></i><span>Example layout (illustrative)</span></div>
+      <p class="tag">Explanation</p><div class="line w90"></div><div class="line w70"></div>
+      <p class="tag">Log summary</p><div class="line w80"></div><div class="line w60"></div>
+      <p class="tag">ATT&amp;CK mapping</p>
+      <div class="row"><b>T1105</b><span>Ingress Tool Transfer</span><em>evidence: R001, R025</em></div>
+      <p class="tag">Next steps for the analyst</p><div class="line w85"></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>The problem</h2>
+  <div class="grid3">
+    <div class="card"><h3>Too many alerts</h3><p>Analysts must read raw alerts and long log records, and work out quickly what happened and what to do.</p></div>
+    <div class="card"><h3>Cloud AI is a privacy risk</h3><p>Pasting sensitive logs into an online AI tool is often not allowed in a security team.</p></div>
+    <div class="card"><h3>Generic AI makes things up</h3><p>Chat tools invent technique IDs and events that are not in the logs, so their answers cannot be trusted blindly.</p></div>
+  </div>
+</section>
+
+<section class="wrap block">
+  <h2>What AlertLens does</h2>
+  <div class="grid3">
+    <div class="card"><h3>Explains the alert</h3><p>Plain-language explanation of what the alert means and why it fired.</p></div>
+    <div class="card"><h3>Summarises the logs</h3><p>Condenses long record lists into the key events, with repeated noise merged.</p></div>
+    <div class="card"><h3>Maps to MITRE ATT&amp;CK</h3><p>Suggests techniques from a local ATT&amp;CK knowledge base and cites the exact records that support each one.</p></div>
+    <div class="card"><h3>Recommends next steps</h3><p>Investigation and response suggestions written for a human analyst to review.</p></div>
+    <div class="card"><h3>Private by design</h3><p>The language model runs locally. No data is sent to an outside AI service.</p></div>
+    <div class="card"><h3>Checked output</h3><p>Every technique ID and every cited record is verified before it is shown. Outdated or invalid IDs are flagged.</p></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>Advisory by design</h2>
+    <p class="lead">AlertLens never blocks an account, isolates a host or changes a setting. It gives the analyst a fast, cited first read, and the analyst stays in control.</p>
+    <p><a class="btn" href="contact.html">Talk to us</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><div class="brand small"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="14" cy="14" r="9" fill="none" stroke="#5eead4" stroke-width="3"/><path d="M21 21l7 7" stroke="#5eead4" stroke-width="3" stroke-linecap="round"/><circle cx="14" cy="14" r="3" fill="#5eead4"/></svg><span>AlertLens</span></div>
+      <p>A local AI assistant for security analysts. Advisory only: every suggestion is for a human to verify.</p></div>
+    <div><h4>Explore</h4><p><a href="about.html">About Us</a> &middot; <a href="services.html">Services</a> &middot; <a href="features.html">Product Features</a> &middot; <a href="demo.html">Demo</a> &middot; <a href="contact.html">Contact Us</a></p></div>
+    <div><h4>Contact</h4><p><a href="mailto:info@alertlens.dev">info@alertlens.dev</a></p>
+      <p class="muted">AlertLens is a university senior project prototype.</p></div>
+  </div>
+  <div class="wrap legal">&copy; 2026 AlertLens. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
