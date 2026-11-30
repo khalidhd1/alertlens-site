@@ -27,13 +27,15 @@
       <p class="lead">AlertLens is a local AI assistant for SOC analysts. It explains the alert, summarises the logs, maps the activity to MITRE ATT&amp;CK with the exact records as evidence, and suggests next steps. Your logs never leave your machine, and nothing is ever executed for you.</p>
       <p class="cta"><a class="btn" href="demo.html">See the demo</a> <a class="btn ghost" href="features.html">Product features</a></p>
     </div>
-    <div class="card mock" aria-label="Example of the AlertLens output layout">
-      <div class="mock-top"><i></i><i></i><i></i><span>Example layout (illustrative)</span></div>
-      <p class="tag">Explanation</p><div class="line w90"></div><div class="line w70"></div>
-      <p class="tag">Log summary</p><div class="line w80"></div><div class="line w60"></div>
-      <p class="tag">ATT&amp;CK mapping</p>
-      <div class="row"><b>T1105</b><span>Ingress Tool Transfer</span><em>evidence: R001, R025</em></div>
-      <p class="tag">Next steps for the analyst</p><div class="line w85"></div>
+    <div class="card flow" aria-label="What AlertLens gives the analyst">
+      <p class="tag">What you get for every alert</p>
+      <ol class="flow-list">
+        <li><span class="num">1</span><div><b>Explanation</b><small>What the alert means, in plain language</small></div></li>
+        <li><span class="num">2</span><div><b>Log summary</b><small>The key events, with repeated noise merged</small></div></li>
+        <li><span class="num">3</span><div><b>ATT&amp;CK mapping</b><small>Suggested techniques with the exact records cited</small></div></li>
+        <li><span class="num">4</span><div><b>Next steps</b><small>Suggestions only. Nothing is ever executed</small></div></li>
+      </ol>
+      <p class="flow-foot">Runs on your own machine. Your logs never leave it.</p>
     </div>
   </div>
 </section>
