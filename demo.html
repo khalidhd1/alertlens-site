@@ -38,11 +38,33 @@
 
 <section class="wrap block">
   <h2>Screenshots</h2>
-  <div class="grid3">
-    <figure class="card"><img src="assets/screenshot-1.png" alt="AlertLens interface: input and explanation" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'muted',textContent:'[Add assets/screenshot-1.png]'}))"><figcaption>Input and explanation</figcaption></figure>
-    <figure class="card"><img src="assets/screenshot-2.png" alt="AlertLens interface: ATT&CK mapping with evidence" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'muted',textContent:'[Add assets/screenshot-2.png]'}))"><figcaption>ATT&amp;CK mapping with cited evidence</figcaption></figure>
-    <figure class="card"><img src="assets/screenshot-3.png" alt="AlertLens interface: recommended next steps" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'muted',textContent:'[Add assets/screenshot-3.png]'}))"><figcaption>Recommended next steps</figcaption></figure>
+  <p class="muted">Click any screenshot to view it full size.</p>
+  <style>
+    .shots{display:grid;grid-template-columns:1fr;gap:22px;margin-top:14px}
+    .shots figure{margin:0;padding:14px}
+    .shots img{width:100%;height:auto;display:block;border-radius:8px;cursor:zoom-in;background:#fff}
+    .shots figcaption{margin-top:10px;color:var(--accent);font-weight:600}
+    #lb{position:fixed;inset:0;background:rgba(4,8,14,.94);display:none;z-index:1000;overflow:auto;padding:24px;cursor:zoom-out}
+    #lb.open{display:block}
+    #lb img{display:block;margin:0 auto;max-width:none;width:min(1500px,100%);height:auto;border-radius:6px;background:#fff}
+    #lb p{color:#cfe0f0;text-align:center;margin:0 0 12px;font-size:.9rem}
+  </style>
+  <div class="shots">
+    <figure class="card"><img src="assets/screenshot-1.png" alt="AlertLens interface: input and explanation"><figcaption>Input and explanation</figcaption></figure>
+    <figure class="card"><img src="assets/screenshot-2.png" alt="AlertLens interface: ATT&amp;CK mapping with evidence"><figcaption>ATT&amp;CK mapping with cited evidence</figcaption></figure>
+    <figure class="card"><img src="assets/screenshot-3.png" alt="AlertLens interface: recommended next steps"><figcaption>Recommended next steps</figcaption></figure>
   </div>
+  <div id="lb" role="dialog" aria-label="Screenshot viewer"><p>Click anywhere or press Esc to close</p><img alt=""></div>
+  <script>
+    (function(){
+      var lb=document.getElementById('lb'), big=lb.querySelector('img');
+      document.querySelectorAll('.shots img').forEach(function(im){
+        im.addEventListener('click',function(){big.src=im.src;big.alt=im.alt;lb.classList.add('open');lb.scrollTop=0;});
+      });
+      lb.addEventListener('click',function(){lb.classList.remove('open');});
+      document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open');});
+    })();
+  </script>
 </section>
 
 <section class="wrap block">
