@@ -23,6 +23,11 @@ h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;margin:.2em 0 .4em}h2{font-
 .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
 .card p{margin:.3em 0;color:var(--muted)}
 .band{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:40px 0;margin-top:30px}
+.flow{padding:22px 24px}.flow-list{list-style:none;margin:10px 0 0;padding:0}
+.flow-list li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}
+.flow-list li:last-child{border-bottom:0}.flow-list b{display:block;color:var(--text)}.flow-list small{color:var(--muted);font-size:.85rem}
+.num{flex:0 0 32px;height:32px;border-radius:50%;background:var(--panel2);border:1px solid var(--accent);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+.flow-foot{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:.85rem}
 .mock{font-size:.9rem}.mock-top{display:flex;gap:6px;align-items:center;margin-bottom:10px;color:var(--muted);font-size:.8rem}
 .mock-top i{width:10px;height:10px;border-radius:50%;background:var(--line);display:inline-block}.mock-top span{margin-left:8px}
 .tag{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:12px 0 4px}
